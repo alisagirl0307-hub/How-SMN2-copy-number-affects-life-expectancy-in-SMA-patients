@@ -10,7 +10,6 @@
 
 <img width="2369" height="1771" alt="smn2_lifespan_regression" src="https://github.com/user-attachments/assets/c53fae41-bfa1-4b23-8163-3062edaeb61f" />
 
-![SMA 患者 SMN2 拷貝數 與 自然病程中位數壽命 關係圖]
 
 ---
 
